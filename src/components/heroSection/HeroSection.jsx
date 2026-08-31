@@ -39,11 +39,11 @@ export default function HeroSection() {
           </div>
 
           <div>
-            <button>
+            <button className="w-full md:w-auto relative z-10">
               <a
                 href="/Ahmed_Fawzy_Frontend_Developer_CV_Final (1).pdf"
                 download
-                className="hidden md:block py-2 px-5 bg-blue-500 text-white font-semibold rounded-lg transition-all duration-300 hover:bg-blue-700 hover:-translate-y-1 hover:shadow-lg"
+                className="inline-block py-2 px-5 bg-blue-500 text-white font-semibold rounded-lg transition-all duration-300 hover:bg-blue-700 hover:-translate-y-1 hover:shadow-lg"
               >
                 Download CV
               </a>
