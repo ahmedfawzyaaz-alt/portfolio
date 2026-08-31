@@ -7,7 +7,7 @@ export default function Navbar() {
     <header>
       <div className="flex justify-between mx-8 items-center my-3">
         <div className="w-20">
-          <img src="./public/assets/AF-logo-matching-vector.svg" alt="" />
+          <img src="/assets/AF-logo-matching-vector.svg" alt="" />
         </div>
 
         <nav>
