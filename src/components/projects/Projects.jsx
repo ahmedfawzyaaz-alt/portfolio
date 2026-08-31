@@ -27,6 +27,7 @@ export default function Projects() {
       description:
         " A modern and responsive personal portfolio website built with React.js and Tailwind CSS. The website showcases my skills, projects, experience, and personal information in a clean and user-friendly interface.",
       Technology: ["React.js", "Tailwind"],
+      live:"https://portfolio-seven-tawny-41.vercel.app/",
       gitHub: "https://github.com/ahmedfawzyaaz-alt",
     },
   ];
