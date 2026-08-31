@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="afBlue" x1="120" y1="470" x2="470" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#123E9B"/>
+      <stop offset="0.55" stop-color="#1458D8"/>
+      <stop offset="1" stop-color="#168BFF"/>
+    </linearGradient>
+    <linearGradient id="afDark" x1="130" y1="80" x2="300" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0F244A"/>
+      <stop offset="1" stop-color="#06132D"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Geometric A -->
+  <path
+    d="M70 490 L270 72 L470 490 L390 490 L270 242 L151 490 Z"
+    fill="url(#afDark)"
+  />
+
+  <!-- Inner A negative space / lower sweep -->
+  <path
+    d="M155 407
+       C205 360 267 329 335 309
+       L310 361
+       C251 379 199 407 151 450
+       Z"
+    fill="#FFFFFF"
+  />
+
+  <!-- Integrated F -->
+  <path
+    d="M300 125
+       L510 125
+       L477 188
+       L349 188
+       L322 238
+       L443 238
+       L410 300
+       L289 300
+       L190 490
+       L111 490
+       L279 166
+       Z"
+    fill="url(#afBlue)"
+  />
+
+  <!-- Clean white separation between A and F -->
+  <path
+    d="M270 242 L322 238 L289 300 L238 302 Z"
+    fill="#FFFFFF"
+  />
+</svg>

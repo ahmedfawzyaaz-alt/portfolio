@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="blue" x1="110" y1="390" x2="400" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0ea5e9"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+
+  <!-- A -->
+  <path
+    d="M78 430 L235 58 L392 430 L315 430 L235 238 L154 430 Z"
+    fill="#0f172a"/>
+
+  <!-- F integrated with A -->
+  <path
+    d="M252 82 H438 L407 142 H302 L281 185 H382 L350 245 H251 L170 430 H94 L228 126 Z"
+    fill="url(#blue)"/>
+
+  <!-- A cross stroke -->
+  <path
+    d="M126 335 Q220 278 314 246 L293 294 Q208 318 143 365 Z"
+    fill="#0f172a"/>
+</svg>
