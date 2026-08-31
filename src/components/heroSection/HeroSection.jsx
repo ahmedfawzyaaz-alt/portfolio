@@ -17,15 +17,15 @@ export default function HeroSection() {
             React.js
           </p>
 
-          <div className="flex gap-3 my-5 ">
-            <a href="#projects">
-              <button className="py-2 px-5 bg-blue-500 rounded text-white cursor-pointer">
+          <div className="flex gap-3 my-5 w-full">
+            <a href="#projects" className="flex-1 md:flex-none">
+              <button className="p-2.5 w-full   whitespace-nowrap  bg-blue-500 rounded text-white cursor-pointer">
                 View My Work
               </button>
             </a>
 
-            <a href="#contact">
-              <button className="py-2 px-5 border border-blue-500 rounded text-black cursor-pointer">
+            <a href="#contact" className="flex-1 md:flex-none">
+              <button className=" w-full p-2.5 border whitespace-nowrap border-blue-500 rounded text-black cursor-pointer">
                 Contact Me{" "}
               </button>
             </a>

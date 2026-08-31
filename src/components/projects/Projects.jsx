@@ -60,27 +60,27 @@ export default function Projects() {
 
                 <div className="flex flex-col flex-1">
                   <h2 className="text-2xl">{item.title}</h2>
-                  <p className="my-3 text- text-gray-500 h-[100px]">{item.description}</p>
-                  <div className="flex gap-4 my-3 min-h-[60px] items-center">
+                  <p className="my-3 text-gray-500 h-[100px]">{item.description}</p>
+                  <div className="flex gap-4 min-h-[60px] items-center">
                     {item.Technology.map((tech) => (
                       <div
                         key={tech}
-                        className="px-3 py-1 rounded border border-gray-400"
+                        className="px-3 py-1 rounded border md:mt-0  whitespace-nowrap mt-10 border-gray-400 "
                       >
-                        <p className="text-blue-500 ">{tech}</p>
+                        <p className="text-blue-500">{tech}</p>
                       </div>
                     ))}
                   </div>
 
-                  <div className="flex justify-between mx-5">
+                  <div className="flex justify-between mx-5 gap-5 whitespace-nowrap mt-5 md:mt-0">
                     <a
-                      className="py-1 px-6 cursor-pointer border border-blue-500 rounded flex items-center gap-3"
+                      className="py-1 px-6 cursor-pointer border border-blue-500 rounded flex items-center gap-3 flex-1 justify-center"
                       href={item.live}
                     >
                       Live Demo <TbLivePhotoFilled />
                     </a>
                     <a
-                      className="py-1 px-6 cursor-pointer border border-black rounded flex items-center gap-3"
+                      className="py-1 px-6 cursor-pointer border border-black rounded flex items-center gap-3 flex-1 justify-center"
                       href={item.gitHub}
                     >
                       GitHub

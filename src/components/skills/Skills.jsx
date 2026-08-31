@@ -94,7 +94,7 @@ export default function Skills() {
 
           {/* other */}
 
-          <div className="p-3 border-b md:border-b-0">
+          <div className="p-3 border-b mx-3 md:border-b-0">
             <h2 className="text-blue-500 font-bold">Other</h2>
 
             <div className="flex justify-between my-3">
