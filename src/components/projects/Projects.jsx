@@ -61,11 +61,11 @@ export default function Projects() {
                 <div className="flex flex-col flex-1">
                   <h2 className="text-2xl">{item.title}</h2>
                   <p className="my-3 text-gray-500 h-[100px]">{item.description}</p>
-                  <div className="flex gap-4 min-h-[60px] items-center">
+                  <div className="flex gap-3 min-h-[60px] items-center w-full">
                     {item.Technology.map((tech) => (
                       <div
                         key={tech}
-                        className="px-3 py-1 rounded border md:mt-0  whitespace-nowrap mt-10 border-gray-400 "
+                        className="px-3 py-1 rounded border md:mt-0  whitespace-nowrap mt-10  border-gray-400 "
                       >
                         <p className="text-blue-500">{tech}</p>
                       </div>
