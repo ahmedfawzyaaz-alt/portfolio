@@ -7,16 +7,12 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
       <div className="flex justify-between items-center mx-4 md:mx-8 py-3">
-
         {/* Logo */}
         <a
           href="#home"
           className="w-16 md:w-20 transition-transform duration-300 hover:scale-110"
         >
-          <img
-            src="/assets/AF-logo-matching-vector.svg"
-            alt="AF Logo"
-          />
+          <img src="/assets/AF-logo-matching-vector.svg" alt="AF Logo" />
         </a>
 
         {/* Desktop Navbar */}
@@ -76,7 +72,7 @@ export default function Navbar() {
 
         {/* Download CV */}
         <a
-          href="/assets/Ahmed-Fawzy-CV.pdf"
+          href="/Ahmed_Fawzy_Frontend_Developer_CV_Final (1).pdf"
           download
           className="hidden md:block py-2 px-5 bg-blue-600 text-white font-semibold rounded-lg transition-all duration-300 hover:bg-blue-700 hover:-translate-y-1 hover:shadow-lg"
         >
@@ -100,7 +96,6 @@ export default function Navbar() {
       >
         <nav className="px-6 pb-5">
           <ul className="flex flex-col items-center gap-5 pt-3 font-semibold text-lg">
-
             <li>
               <a
                 href="#home"
@@ -150,7 +145,6 @@ export default function Navbar() {
                 Contact me
               </a>
             </li>
-
           </ul>
 
           <div className="flex justify-center mt-5">

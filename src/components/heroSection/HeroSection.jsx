@@ -18,13 +18,17 @@ export default function HeroSection() {
           </p>
 
           <div className="flex gap-3 my-5 ">
-            <button className="py-2 px-5 bg-blue-500 rounded text-white cursor-pointer">
-              View My Work
-            </button>
+            <a href="#projects">
+              <button className="py-2 px-5 bg-blue-500 rounded text-white cursor-pointer">
+                View My Work
+              </button>
+            </a>
 
-            <button className="py-2 px-5 border border-blue-500 rounded text-black cursor-pointer">
-              Contact Me{" "}
-            </button>
+            <a href="#contact">
+              <button className="py-2 px-5 border border-blue-500 rounded text-black cursor-pointer">
+                Contact Me{" "}
+              </button>
+            </a>
           </div>
 
           <div className="flex gap-9 my-8 md:my-5 justify-center md:justify-start relative z-10">
@@ -35,8 +39,14 @@ export default function HeroSection() {
           </div>
 
           <div>
-            <button className="py-2 px-5 bg-[#0000ff9b] text-white rounded my-2 cursor-pointer">
-              Download CV
+            <button>
+              <a
+                href="/Ahmed_Fawzy_Frontend_Developer_CV_Final (1).pdf"
+                download
+                className="hidden md:block py-2 px-5 bg-blue-500 text-white font-semibold rounded-lg transition-all duration-300 hover:bg-blue-700 hover:-translate-y-1 hover:shadow-lg"
+              >
+                Download CV
+              </a>
             </button>
           </div>
         </div>
