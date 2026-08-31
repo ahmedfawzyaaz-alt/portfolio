@@ -149,7 +149,7 @@ export default function Navbar() {
 
           <div className="flex justify-center mt-5">
             <a
-              href="/assets/Ahmed-Fawzy-CV.pdf"
+              href="Ahmed_Fawzy_Frontend_Developer_CV_Final (1).pdf"
               download
               className="py-2 px-6 bg-blue-600 text-white font-semibold rounded-lg transition-all duration-300 hover:bg-blue-700 hover:-translate-y-1 hover:shadow-lg"
             >

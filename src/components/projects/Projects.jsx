@@ -70,7 +70,7 @@ export default function Projects() {
                         <p className="text-blue-500">{tech}</p>
                       </div>
                     ))}
-                  </div>
+                  </div>           
 
                   <div className="flex justify-between mx-5 gap-5 whitespace-nowrap mt-5 md:mt-0">
                     <a
