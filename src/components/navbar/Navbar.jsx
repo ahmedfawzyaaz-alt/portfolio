@@ -72,7 +72,7 @@ export default function Navbar() {
 
         {/* Download CV */}
         <a
-          href="/Ahmed_Fawzy_Frontend_Developer_CV_Final (1).pdf"
+          href="/Ahmed_Fawzy_Frontend_Developer_CV_Final (3).pdf"
           download
           className="hidden md:block py-2 px-5 bg-blue-600 text-white font-semibold rounded-lg transition-all duration-300 hover:bg-blue-700 hover:-translate-y-1 hover:shadow-lg"
         >
@@ -149,7 +149,7 @@ export default function Navbar() {
 
           <div className="flex justify-center mt-5">
             <a
-              href="Ahmed_Fawzy_Frontend_Developer_CV_Final (1).pdf"
+              href="Ahmed_Fawzy_Frontend_Developer_CV_Final (1) (5).pdf"
               download
               className="py-2 px-6 bg-blue-600 text-white font-semibold rounded-lg transition-all duration-300 hover:bg-blue-700 hover:-translate-y-1 hover:shadow-lg"
             >
